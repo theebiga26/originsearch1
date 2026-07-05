@@ -1,0 +1,6 @@
+{
+  "name": "OriginSearch.one",
+  "description": "Enterprise AI Deployment Platform - Premium, intelligent deployment layer for production AI systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
